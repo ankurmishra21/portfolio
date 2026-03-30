@@ -1,0 +1,8 @@
+/* Change primary color */
+:root {
+    --primary: #2563eb;
+    --secondary: #ff6b6b;
+}
+
+/* Or update gradients */
+/* background: linear-gradient(135deg, #YOUR-COLOR1 0%, #YOUR-COLOR2 100%); */
